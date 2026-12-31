@@ -1,5 +1,7 @@
 # Happy New Year 2027, Alexander! — Hare Krishna
 
+![New Year 2027 greeting card preview](./og-preview.jpg)
+
 An interactive New Year greeting card built for a Hare Krishna friend (Alexander), optimized for both mobile and desktop screens.
 
 ## Features
